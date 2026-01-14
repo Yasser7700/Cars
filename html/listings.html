@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>معرض السيارات - أوبتك</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <i class="fa-solid fa-car-side"></i>
+        <span>أوبتك للسيارات</span>
+      </div>
+      <nav class="primary-nav">
+        <a href="../index.html">الرئيسية</a>
+        <a href="listings.html" aria-current="page">السيارات</a>
+         <a href="categories.html">حسب الفئة</a>
+        <a href="services.html">الخدمات</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn ghost" href="login.html">تسجيل الدخول</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="listing-grid">
+        <aside class="filters">
+          <h3>فلترة ذكية</h3>
+          <form id="filterForm">
+            <label>
+              الفئة
+              <select>
+                <option>سيدان</option>
+                <option>دفع رباعي</option>
+                <option>رياضية</option>
+                <option>كهربائية</option>
+              </select>
+            </label>
+            <label>
+              نوع الوقود
+              <select>
+                <option>بنزين</option>
+                <option>ديزل</option>
+                <option>كهرباء</option>
+                <option>هايبرد</option>
+              </select>
+            </label>
+            <label>
+              السعر من
+              <input type="number" placeholder="100,000" />
+            </label>
+            <label>
+              السعر إلى
+              <input type="number" placeholder="400,000" />
+            </label>
+            <label>
+              عدد الكيلومترات
+              <input type="number" placeholder="0" />
+            </label>
+            <label>
+              اللون
+              <input type="color" value="#1a365d" />
+            </label>
+            <label>
+              ترتيب النتائج
+              <select>
+                <option>الأحدث</option>
+                <option>الأقل سعراً</option>
+                <option>الأعلى سعراً</option>
+                <option>الأقل كيلومتراً</option>
+              </select>
+            </label>
+            <div class="filter-actions">
+              <button type="reset" class="btn ghost">إعادة التعيين</button>
+              <button type="button" class="btn primary">عرض النتائج</button>
+            </div>
+          </form>
+        </aside>
+        <section class="detailed-list">
+          <div class="results-header">
+            <p>١٢٤ نتائج</p>
+            <div class="sort-options">
+              <span>الترتيب:</span>
+              <button class="pill active">الأحدث</button>
+              <button class="pill">الأقل سعراً</button>
+              <button class="pill">الأعلى سعراً</button>
+            </div>
+          </div>
+          <article class="detailed-card">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=80" alt="تويوتا لاندكروزر" />
+              <span class="badge">عرض خاص</span>
+            </div>
+            <div class="card-info">
+              <h3>تويوتا لاندكروزر</h3>
+              <p>مسافة قليلة، داخلية جلد، نظام صوتي متقدم.</p>
+              <div class="info-row">
+                <span><i class="fa-solid fa-road"></i> 40,000 كم</span>
+                <span><i class="fa-solid fa-calendar"></i> 2021</span>
+                <span><i class="fa-solid fa-gas-pump"></i> بنزين</span>
+              </div>
+              <div class="info-row">
+                <span><i class="fa-solid fa-tachometer-alt-fast"></i> أوتوماتيك</span>
+                <span><i class="fa-solid fa-star"></i> 4.9 تقييم العملاء</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <span class="price">395,000 ر.س</span>
+              <button class="btn ghost">مقارنة</button>
+              <a class="btn primary" href="details.html">عرض التفاصيل</a>
+            </div>
+          </article>
+          <article class="detailed-card">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=900&q=80" alt="مرسيدس CLA" />
+              <span class="badge">مميز</span>
+            </div>
+            <div class="card-info">
+              <h3>مرسيدس CLA</h3>
+              <p>داخلية فاخرة، سقف بانورامي، نظام ملاحة.</p>
+              <div class="info-row">
+                <span><i class="fa-solid fa-road"></i> 18,000 كم</span>
+                <span><i class="fa-solid fa-calendar"></i> 2023</span>
+                <span><i class="fa-solid fa-bolt"></i> هايبرد</span>
+              </div>
+              <div class="info-row">
+                <span><i class="fa-solid fa-tachometer-alt-fast"></i> أوتوماتيك</span>
+                <span><i class="fa-solid fa-star"></i> 4.8 تقييم العملاء</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <span class="price">410,000 ر.س</span>
+              <button class="btn ghost">مقارنة</button>
+              <a class="btn primary" href="details.html">عرض التفاصيل</a>
+            </div>
+          </article>
+          <article class="detailed-card">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=900&q=80" alt="مرسيدس EQS" />
+              <span class="badge">نظيف</span>
+            </div>
+            <div class="card-info">
+              <h3>مرسيدس EQS</h3>
+              <p>طاقة كهربائية، ضمان ممتد، نظام دعم السائق.</p>
+              <div class="info-row">
+                <span><i class="fa-solid fa-road"></i> 8,000 كم</span>
+                <span><i class="fa-solid fa-calendar"></i> 2024</span>
+                <span><i class="fa-solid fa-bolt"></i> كهرباء</span>
+              </div>
+              <div class="info-row">
+                <span><i class="fa-solid fa-tachometer-alt-fast"></i> أوتوماتيك</span>
+                <span><i class="fa-solid fa-star"></i> 5.0 تقييم العملاء</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <span class="price">450,000 ر.س</span>
+              <button class="btn ghost">مقارنة</button>
+              <a class="btn primary" href="details.html">عرض التفاصيل</a>
+            </div>
+          </article>
+          <div class="pagination">
+            <button class="btn ghost">&lsaquo; السابق</button>
+            <span>1 / 5</span>
+            <button class="btn primary">التالي &rsaquo;</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <h3>أوبتك للسيارات</h3>
+        <p>سمعة في الجودة، شفافية في الأسعار، ورضا مستمر.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">الرئيسية</a>
+        <a href="listings.html">السيارات</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html">التواصل</a>
+      </div>
+      <p class="disclaimer">© جميع الحقوق محفوظة 2026</p>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>

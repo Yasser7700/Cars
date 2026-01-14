@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تفاصيل السيارة - أوبتك</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <i class="fa-solid fa-car-side"></i>
+        <span>أوبتك للسيارات</span>
+      </div>
+      <nav class="primary-nav">
+        <a href="../index.html">الرئيسية</a>
+        <a href="listings.html">السيارات</a>
+        <a href="categories.html">حسب الفئة</a>
+        <a href="services.html">الخدمات</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn ghost" href="login.html">تسجيل الدخول</a>
+      </div>
+    </header>
+
+    <main class="details-main">
+      <section class="breadcrumb">
+        <p>الرئيسية &gt; سيارات مستعملة &gt; تويوتا &gt; كامري 2019</p>
+      </section>
+      <section class="details-gallery">
+        <div class="gallery-main">
+          <img
+            src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80"
+            alt="تويوتا كامري 2019"
+            id="currentGalleryImage"
+          />
+        </div>
+        <div class="gallery-controls">
+          <button class="btn ghost" id="prevThumbnail">السابق</button>
+          <button class="btn ghost" id="nextThumbnail">التالي</button>
+          <button class="btn primary" id="toggle360">عرض 360°</button>
+        </div>
+        <div class="gallery-360" id="gallery360Message">
+          <p>انقر على "عرض 360°" لجولة تفاعلية حول السيارة.</p>
+        </div>
+        <div class="thumbnail-grid">
+          <img
+            src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=500&q=80"
+            alt="صورة أمامية"
+            data-index="0"
+            class="active"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1474073705359-829ad9d2c759?auto=format&fit=crop&w=500&q=80"
+            alt="مقصورة"
+            data-index="1"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=500&q=80"
+            alt="مقعد خلفي"
+            data-index="2"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=500&q=80"
+            alt="محرك"
+            data-index="3"
+          />
+        </div>
+        <div class="spec-table">
+          <h3>جدول المواصفات</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>البند</th>
+                <th>الوصف</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>المحرك</td>
+                <td>2.5L V6، 203 حصان</td>
+              </tr>
+              <tr>
+                <td>القير</td>
+                <td>أوتوماتيك 8 سرعات</td>
+              </tr>
+              <tr>
+                <td>نوع الوقود</td>
+                <td>بنزين</td>
+              </tr>
+              <tr>
+                <td>التعليق</td>
+                <td>مستقل مع ممتصات صدمات متقدمة</td>
+              </tr>
+              <tr>
+                <td>أنظمة الأمان</td>
+                <td>ABS، ESC، 8 وسائد هوائية، مساعد الصعود</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="details-info">
+        <div>
+          <h1>تويوتا كامري 2019</h1>
+          <p class="price">265,000 ر.س</p>
+          <p class="muted">الموقع: الرياض | الحالة: مستعملة | البائع: الوكالة</p>
+        </div>
+        <div class="details-meta">
+          <div>
+            <span>الوقود</span>
+            <strong>بنزين</strong>
+          </div>
+          <div>
+            <span>العدد</span>
+            <strong>32,000 كم</strong>
+          </div>
+          <div>
+            <span>القير</span>
+            <strong>أوتوماتيك</strong>
+          </div>
+          <div>
+            <span>اللون</span>
+            <strong>أبيض لؤلؤي</strong>
+          </div>
+        </div>
+        <div class="details-actions">
+          <button class="btn primary">احجز معاينة</button>
+          <button class="btn ghost">اطلب عرض تمويل</button>
+          <button class="btn ghost">أضف للمفضلة</button>
+        </div>
+      </section>
+
+      <section class="specifications">
+        <header>
+          <h2>المواصفات الفنية</h2>
+          <p>جميع التفاصيل للتأكد من جودة السيارة.</p>
+        </header>
+        <div class="spec-grid">
+          <article>
+            <h3>المحرك</h3>
+            <p>2.5L تويوتا V6 - 203 حصان</p>
+          </article>
+          <article>
+            <h3>الأداء</h3>
+            <p>0-100 كم/ساعة خلال 7.8 ثانية</p>
+          </article>
+          <article>
+            <h3>الاستهلاك</h3>
+            <p>7.5 لتر/100 كم في المدينة</p>
+          </article>
+          <article>
+            <h3>الأبعاد</h3>
+            <p>طول 4890 مم - عرض 1840 مم</p>
+          </article>
+          <article>
+            <h3>الوزن</h3>
+            <p>1,570 كغم</p>
+          </article>
+          <article>
+            <h3>أنظمة الأمان</h3>
+            <p>تحكم استقرار، 8 وسائد هوائية، نظام فرامل ABS</p>
+          </article>
+          <article>
+            <h3>الراحة</h3>
+            <p>مقاعد جلدية، شاشة 12 بوصة، تحكم رباعي المناطق</p>
+          </article>
+          <article>
+            <h3>التجهيزات</h3>
+            <p>كاميرا 360 درجة، مثبت سرعة ذكي، سقف بانورامي</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="history">
+        <header>
+          <h2>التاريخ والصيانة</h2>
+        </header>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> تم فحص السيارة في مركز تويوتا المعتمد.</li>
+          <li><i class="fa-solid fa-check"></i> سجل صيانة كامل، تغيير زيت كل 8,000 كم.</li>
+          <li><i class="fa-solid fa-check"></i> خضعت السيارة لفحص فني شامل قبل العرض.</li>
+          <li><i class="fa-solid fa-check"></i> عدد الملاك السابقين: 1</li>
+        </ul>
+      </section>
+
+      <section class="seller">
+        <article>
+          <div class="avatar">
+            <img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=200&q=80" alt="البائع" />
+          </div>
+          <div>
+            <h3>فريق أوبتك للسيارات</h3>
+            <p>تقييم: ⭐⭐⭐⭐☆ (4.9)</p>
+            <p>منذ 2016 في السوق ويعرض أكثر من 120 سيارة.</p>
+            <p><i class="fa-solid fa-phone"></i> 9200 12345</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="finance">
+        <header>
+          <h2>حاسبة التمويل</h2>
+        </header>
+        <form class="finance-form">
+          <label>
+            مبلغ التمويل
+            <input type="number" placeholder="250,000" />
+          </label>
+          <label>
+            مدة السداد (شهور)
+            <input type="number" placeholder="36" />
+          </label>
+          <label>
+            سعر الفائدة
+            <input type="number" placeholder="4.5" step="0.1" />
+          </label>
+          <button class="btn primary" type="button">احسب القسط</button>
+        </form>
+      </section>
+
+      <section class="map-section">
+        <iframe
+          title="موقع المعرض"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61563.33450643329!2d44.2304219515467!3d15.338073787037837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1603db74d0230405%3A0x68c4f0de71e3be12!2z2KzYp9mF2LnYqSDYtdmG2LnYp9ihINin2YTYrNiv2YrYr9ip!5e0!3m2!1sar!2s!4v1768246203054!5m2!1sar!2s"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </section>
+
+      <section class="similar-cars">
+        <header>
+          <h2>سيارات مشابهة</h2>
+          <p>خيارات أخرى بنفس الفئة والجودة لتوسيع الاختيار.</p>
+        </header>
+        <div class="card-grid">
+          <article>
+            <h3>لكزس ES 250</h3>
+            <p>موديل 2020، 25,000 كم، لون أسود</p>
+            <p class="price">375,000 ر.س</p>
+            <button class="btn ghost">مقارنة</button>
+            <a class="btn primary" href="details.html">العرض الكامل</a>
+          </article>
+          <article>
+            <h3>تويوتا برادو</h3>
+            <p>موديل 2021، دفع رباعي، ضمان ممتد</p>
+            <p class="price">420,000 ر.س</p>
+            <button class="btn ghost">مقارنة</button>
+            <a class="btn primary" href="details.html">العرض الكامل</a>
+          </article>
+          <article>
+            <h3>مرسيدس GLE</h3>
+            <p>موديل 2022، هايبرد، نظام تحكم ذكي</p>
+            <p class="price">510,000 ر.س</p>
+            <button class="btn ghost">مقارنة</button>
+            <a class="btn primary" href="details.html">العرض الكامل</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <h3>أوبتك للسيارات</h3>
+        <p>سمعة في الجودة، شفافية في الأسعار، ورضا مستمر.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">الرئيسية</a>
+        <a href="listings.html">السيارات</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html">التواصل</a>
+      </div>
+      <p class="disclaimer">© جميع الحقوق محفوظة 2026</p>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>

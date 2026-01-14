@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تسجيل الدخول - أوبتك للسيارات</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <i class="fa-solid fa-car-side"></i>
+        <span>أوبتك للسيارات</span>
+      </div>
+      <nav class="primary-nav">
+        <a href="../index.html">الرئيسية</a>
+        <a href="listings.html">السيارات</a>
+         <a href="categories.html">حسب الفئة</a>
+        <a href="services.html">الخدمات</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn ghost" href="login.html" aria-current="page">تسجيل الدخول</a>
+      </div>
+    </header>
+
+    <main class="contact">
+      <section class="contact-info">
+        <h2>مرحباً بعودتك</h2>
+        <p>سجّل دخولك للوصول إلى حسابك، إدارة إعلاناتك، وتلقي العروض المخصصة.</p>
+        <ul>
+          <li><i class="fa-solid fa-shield-halved"></i> بياناتك مخزّنة بأمان</li>
+          <li><i class="fa-solid fa-bell"></i> تنبيهات فورية لعروض جديدة</li>
+          <li><i class="fa-solid fa-headset"></i> دعم فني على مدار الساعة</li>
+        </ul>
+      </section>
+      <section class="contact-form">
+        <form id="loginForm" novalidate>
+          <label>
+            البريد الإلكتروني
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            كلمة المرور
+            <input type="password" name="password" required minlength="6" />
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" name="remember" />
+            <span>تذكرني</span>
+          </label>
+          <button type="submit" class="btn primary">تسجيل الدخول</button>
+          <p class="form-feedback" aria-live="polite"></p>
+        </form>
+        <p>لا تملك حساباً؟ <a href=" register.html">أنشئ حساباً الآن</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <h3>أوبتك للسيارات</h3>
+        <p>سمعة في الجودة، شفافية في الأسعار، ورضا مستمر.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">الرئيسية</a>
+        <a href="listings.html">السيارات</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html">التواصل</a>
+      </div>
+      <p class="disclaimer">© جميع الحقوق محفوظة 2026</p>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إنشاء حساب - أوبتك</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <i class="fa-solid fa-car-side"></i>
+        <span>أوبتك للسيارات</span>
+      </div>
+      <nav class="primary-nav">
+        <a href="../index.html">الرئيسية</a>
+        <a href="listings.html">السيارات</a>
+        <a href="categories.html">حسب الفئة</a>
+        <a href="services.html">الخدمات</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn ghost" href="login.html">تسجيل الدخول</a>
+      </div>
+    </header>
+
+    <main class="registration">
+      <header class="section-heading">
+        <h1>إنشاء حساب</h1>
+        <p>سجل للحصول على إشعارات العروض الجديدة وتمويل مخصص.</p>
+      </header>
+      <form id="registrationForm" novalidate>
+        <label>
+          الاسم الكامل
+          <input type="text" name="fullName" required minlength="3" />
+        </label>
+        <label>
+          البريد الإلكتروني
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          رقم الهاتف
+          <input type="tel" name="phone" pattern="[+]?([0-9٠-٩][\s-]?){8,12}" inputmode="numeric" required />
+        </label>
+        <label>
+          كلمة المرور
+          <input type="password" name="password" required minlength="6" />
+        </label>
+        <label>
+          تأكيد كلمة المرور
+          <input type="password" name="confirmPassword" required minlength="6" />
+        </label>
+        <button type="submit" class="btn primary">إنشاء حساب</button>
+        <p class="form-feedback" aria-live="polite"></p>
+      </form>
+      <p>لديك حساب بالفعل؟ <a href="login.html">تسجيل الدخول</a></p>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <h3>أوبتك للسيارات</h3>
+        <p>سمعة في الجودة، شفافية في الأسعار، ورضا مستمر.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">الرئيسية</a>
+        <a href="listings.html">السيارات</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html">التواصل</a>
+      </div>
+      <p class="disclaimer">© جميع الحقوق محفوظة 2026</p>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>

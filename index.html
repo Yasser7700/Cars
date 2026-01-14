@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة أوبتك للسيارات</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" type="text/css" href="https://wowslider.com/sliders/demo-18/engine1/style.css" />
+    <script type="text/javascript" src="https://wowslider.com/sliders/demo-18/engine1/jquery.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <i class="fa-solid fa-car-side"></i>
+        <span>أوبتك للسيارات</span>
+      </div>
+      <nav class="primary-nav">
+        <a href="index.html" aria-current="page">الرئيسية</a>
+        <a href="html/listings.html">السيارات</a>
+        <a href="html/categories.html">حسب الفئة</a>
+        <a href="html/services.html">الخدمات</a>
+        <a href="html/blog.html">المدونة</a>
+        <a href="html/contact.html">اتصل بنا</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn ghost" href="html/login.html">تسجيل الدخول</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <aside>
+          <div id="wowslider-container1">
+            <div class="ws_images"><ul>
+                <li><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80" alt="عرض 1" title="عروض حصرية" id="wows1_0"/></li>
+                <li><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80" alt="عرض 2" title="تجربة فورية" id="wows1_1"/></li>
+                <li><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80" alt="عرض 3" title="خدمة متميزة" id="wows1_2"/></li>
+            </ul></div>
+            <div class="ws_bullets"><div>
+                <a href="#" title="1">1</a>
+                <a href="#" title="2">2</a>
+                <a href="#" title="3">3</a>
+            </div></div>
+            <div class="ws_shadow"></div>
+          </div>
+        </aside>
+        <div class="hero-search">
+          <h1>اعثر على السيارة التي تناسبك خلال دقائق</h1>
+          <form id="heroSearchForm" class="search-form">
+            <label>
+              نوع السيارة
+              <select>
+                <option value="">كل الأنواع</option>
+                <option value="جديدة">جديدة</option>
+                <option value="مستعملة">مستعملة</option>
+              </select>
+            </label>
+            <label>
+              الماركة
+              <select>
+                <option value="">كل الماركات</option>
+                <option value="تويوتا">تويوتا</option>
+                <option value="كيا">كيا</option>
+                <option value="مرسيدس">مرسيدس</option>
+                <option value="لكزس">لكزس</option>
+                <option value="جيب">جيب</option>
+              </select>
+            </label>
+            <label>
+              الموديل
+              <input id="heroModel" list="modelSuggestions" type="text" placeholder="اكتب الموديل" />
+              <datalist id="modelSuggestions">
+                <option value="كامري"></option>
+                <option value="لاندكروزر"></option>
+                <option value="CLA"></option>
+                <option value="رانجلر"></option>
+                <option value="إي كيو إس"></option>
+              </datalist>
+            </label>
+            <label>
+              نطاق السعر
+              <input type="range" min="10000" max="500000" value="500000" />
+            </label>
+            <button type="submit" class="btn primary">البحث الآن</button>
+          </form>
+          <div class="search-suggestions" id="searchSuggestions" aria-live="polite"></div>
+          <div class="search-results" id="searchResults" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="featured-cars">
+        <header class="section-heading">
+          <h2>عروضنا المميزة</h2>
+          <p>اختيار دقيق من السيارات المعتمدة مع ضمان شامل</p>
+          <a href="html/listings.html" class="btn ghost">عرض المزيد</a>
+        </header>
+        <div class="showcase">
+          <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=800&q=80" alt="سيارة فاخرة" />
+            <div class="card-body">
+              <h3>تويوتا كامري</h3>
+              <p>موديل 2023 - 20,000 كم - بنزين</p>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-calendar-days"></i> 2023</span>
+                <span><i class="fa-solid fa-gauge-high"></i> 20,000 كم</span>
+              </div>
+              <div class="card-price">
+                <span class="price">280,000 ر.س</span>
+                <button class="btn ghost">عرض التفاصيل</button>
+              </div>
+            </div>
+          </div>
+          <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80" alt="سيارة دفع رباعي" />
+            <div class="card-body">
+              <h3>جيب رانجلر</h3>
+              <p>موديل 2022 - 35,000 كم - دفع رباعي</p>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-calendar-days"></i> 2022</span>
+                <span><i class="fa-solid fa-road"></i> 35,000 كم</span>
+              </div>
+              <div class="card-price">
+                <span class="price">320,000 ر.س</span>
+                <button class="btn ghost">عرض التفاصيل</button>
+              </div>
+            </div>
+          </div>
+          <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80" alt="سيارة كهربائية" />
+            <div class="card-body">
+              <h3>مرسيدس EQS</h3>
+              <p>موديل 2024 - كهرباء - ضمان 5 سنوات</p>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-bolt"></i> كهرباء</span>
+                <span><i class="fa-solid fa-shield-halved"></i> ضمان 5 سنوات</span>
+              </div>
+              <div class="card-price">
+                <span class="price">450,000 ر.س</span>
+                <button class="btn ghost">عرض التفاصيل</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories" id="categories">
+        <header class="section-heading">
+          <h2>فئات السيارات</h2>
+          <p>تقسيم ذكي لتتناسب السيارة مع نمط حياتك</p>
+        </header>
+        <div class="category-grid">
+          <article>
+            <i class="fa-solid fa-car-side"></i>
+            <h3>سداني</h3>
+            <p>توازن مثالي بين الرفاهية والعملية.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-4x4"></i>
+            <h3>دفع رباعي</h3>
+            <p>جاهزة لأي مغامرة في أي طريق.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-flag-checkered"></i>
+            <h3>رياضية</h3>
+            <p>أداء عالي وخطوط ديناميكية.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-users"></i>
+            <h3>عائلية</h3>
+            <p>راحة ومساحة إضافية للرحلات الطويلة.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <header class="section-heading">
+          <h2>خدماتنا</h2>
+          <p>منفعة واضحة عبر كل مرحلة من رحلة الشراء</p>
+        </header>
+        <div class="service-grid">
+          <article>
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>ضمان الجودة</h3>
+            <p>فحص شامل وتحليل تقني قبل التسليم.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-wrench"></i>
+            <h3>فحص السيارات</h3>
+            <p>تقرير فني تفصيلي يصل إلى قيمة كل جزء.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+            <h3>تمويل ميسر</h3>
+            <p>خطط سداد مرنة وثابتة مع مستشارين ماليين.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-truck-moving"></i>
+            <h3>توصيل مجاني</h3>
+            <p>نوصّلك حتى بابك مع متابعة مستمرة.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="stats">
+        <article>
+          <h3>4,250+</h3>
+          <p>سيارة مباعة خلال العام</p>
+        </article>
+        <article>
+          <h3>98%</h3>
+          <p>عملاء سعداء وفق الاستطلاعات</p>
+        </article>
+        <article>
+          <h3>45 ماركة</h3>
+          <p>موجودة ضمن المعرض</p>
+        </article>
+        <article>
+          <h3>32 مدينة</h3>
+          <p>نغطيها بخدماتنا</p>
+        </article>
+      </section>
+
+      <section class="blog-preview">
+        <header class="section-heading">
+          <h2>أحدث المقالات</h2>
+          <p>رؤى تفصيلية تساعدك على اتخاذ القرار</p>
+        </header>
+        <div class="blog-grid">
+          <article>
+            <h3>كيف تختار أول سيارة كهربائية؟</h3>
+            <p>عوامل عليا لتحديد مدى السفر، الشحن، والتكلفة.</p>
+            <a href="html/blog.html">اقرأ المزيد <i class="fa-solid fa-arrow-left"></i></a>
+          </article>
+          <article>
+            <h3>5 نصائح لتفادي مصاريف الصيانة المفاجئة</h3>
+            <p>فحص دوري ذكي، واستخدام قطع أصلية، واستراتيجية دعم فني.</p>
+            <a href="html/blog.html">اقرأ المزيد <i class="fa-solid fa-arrow-left"></i></a>
+          </article>
+          <article>
+            <h3>تفاصيل تمويل السيارات في 2026</h3>
+            <p>خطط سداد قابلة للتخصيص، بفائدة شفافة ووقت سريع.</p>
+            <a href="html/blog.html">اقرأ المزيد <i class="fa-solid fa-arrow-left"></i></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div>
+          <h2>جاهز لتجربة متميزة؟</h2>
+          <p>تواصل مع فريقنا لتحديد موعد معاينة أو طلب تمويل خاص.</p>
+        </div>
+        <a href="html/contact.html" class="btn primary">تواصل معنا الآن</a>
+      </section>
+   </main>
+
+    <footer class="site-footer">
+      <div>
+        <h3>أوبتك للسيارات</h3>
+        <p>سمعة في الجودة، شفافية في الأسعار، ورضا مستمر.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="html/listings.html">السيارات</a>
+        <a href="html/blog.html">المدونة</a>
+        <a href="html/contact.html">التواصل</a>
+      </div>
+      <p class="disclaimer">© جميع الحقوق محفوظة 2026</p>
+    </footer>
+
+    <script type="text/javascript" src="https://wowslider.com/sliders/demo-18/engine1/wowslider.js"></script>
+    <script type="text/javascript" src="https://wowslider.com/sliders/demo-18/engine1/script.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
